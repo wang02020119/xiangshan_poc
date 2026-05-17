@@ -1,0 +1,16 @@
+
+/cascade-mountdir/minimal_prefetch_runs/initial_20260518_003142/build/ori_control_rd_x1_imm1856.elf:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+0000000080000000 <_start>:
+    80000000:	00000713          	addi	x14,x0,0
+    80000004:	74076093          	ori	x1,x14,1856
+    80000008:	0040006f          	jal	x0,8000000c <stop>
+
+000000008000000c <stop>:
+    8000000c:	600002b7          	lui	x5,0x60000
+    80000010:	4305                	c.li	x6,1
+    80000012:	0062b023          	sd	x6,0(x5) # 60000000 <_start-0x20000000>
+    80000016:	a001                	c.j	80000016 <stop+0xa>

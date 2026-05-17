@@ -1,0 +1,8 @@
+OUT_DIR=/home/dubhe/wjs/cascade_cpu_fuzzing/mount/minimal_prefetch_runs/initial_20260518_003142
+RUNNER=/cascade-mountdir/cascade_xiangshan_vanilla_control_20260514_0219/cascade/build/run_vanilla_notrace_0.1/default-verilator/Vtop_tiny_soc
+DONE baseline_stop exit=0 elapsed=5 found_stop=1 reached_simlen=0 dump_count=0
+DONE ori_control_rd_x1_imm1856 exit=0 elapsed=5 found_stop=1 reached_simlen=0 dump_count=0
+DONE ori_control_rd_x1_imm_neg351 exit=0 elapsed=5 found_stop=1 reached_simlen=0 dump_count=0
+DONE prefetch_i_a4_0 exit=0 elapsed=24 found_stop=0 reached_simlen=1 dump_count=0
+DONE prefetch_r_a4_0 exit=0 elapsed=25 found_stop=0 reached_simlen=1 dump_count=0
+SUMMARY=/home/dubhe/wjs/cascade_cpu_fuzzing/mount/minimal_prefetch_runs/initial_20260518_003142/summary.tsv

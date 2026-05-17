@@ -1,0 +1,4 @@
+case	note
+prefetch_r_high_base_zero_offset	prefetch.r 0(a4) with a4 = -1, targeting high invalid memory.
+prefetch_w_high_base_zero_offset	prefetch.w 0(a4) with a4 = -1, targeting high invalid memory.
+prefetch_w_base0_neg352	prefetch.w using the historical negative-offset shape, targeting high invalid memory.

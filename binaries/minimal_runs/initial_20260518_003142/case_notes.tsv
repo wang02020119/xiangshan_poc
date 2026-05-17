@@ -1,0 +1,6 @@
+case	note
+baseline_stop	Control: direct stop without prefetch.
+ori_control_rd_x1_imm1856	Control for 0x74076013 with rd != x0, so it stays an ORI.
+ori_control_rd_x1_imm_neg351	Control for 0xea176013 with rd != x0, so it stays an ORI.
+prefetch_i_a4_0	Minimal candidate: prefetch.i 1856(a4), a4 = 0.
+prefetch_r_a4_0	Minimal candidate: prefetch.r -352(a4), a4 = 0.

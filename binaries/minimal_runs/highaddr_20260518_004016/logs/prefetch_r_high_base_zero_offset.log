@@ -1,0 +1,7 @@
+Starting getting env variables.
+SIMLEN set to 5000 ticks.
+Loading RAM ELF: /cascade-mountdir/minimal_prefetch_runs/highaddr_20260518_004016/build/prefetch_r_high_base_zero_offset.elf
+Opening ELF at path: /cascade-mountdir/minimal_prefetch_runs/highaddr_20260518_004016/build/prefetch_r_high_base_zero_offset.elf
+Reached SIMLEN (4995 cycles). Stopping.
+Testbench complete!
+Elapsed time: 25299.

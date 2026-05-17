@@ -1,0 +1,6 @@
+OUT_DIR=/home/dubhe/wjs/cascade_cpu_fuzzing/mount/minimal_prefetch_runs/highaddr_20260518_004016
+RUNNER=/cascade-mountdir/cascade_xiangshan_vanilla_control_20260514_0219/cascade/build/run_vanilla_notrace_0.1/default-verilator/Vtop_tiny_soc
+DONE prefetch_r_high_base_zero_offset exit=0 elapsed=25 found_stop=0 reached_simlen=1 dump_count=0
+DONE prefetch_w_high_base_zero_offset exit=0 elapsed=25 found_stop=0 reached_simlen=1 dump_count=0
+DONE prefetch_w_base0_neg352 exit=0 elapsed=25 found_stop=0 reached_simlen=1 dump_count=0
+SUMMARY=/home/dubhe/wjs/cascade_cpu_fuzzing/mount/minimal_prefetch_runs/highaddr_20260518_004016/summary.tsv

@@ -1,0 +1,4 @@
+case	note
+prefetch_i_valid_base_zero_offset	prefetch.i 0(a4) with a4 pointing at DRAM/code.
+prefetch_r_valid_base_zero_offset	prefetch.r 0(a4) with a4 pointing at DRAM/code.
+prefetch_w_valid_base_zero_offset	prefetch.w 0(a4) with a4 pointing at DRAM/code.

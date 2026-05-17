@@ -1,0 +1,6 @@
+OUT_DIR=/home/dubhe/wjs/cascade_cpu_fuzzing/mount/minimal_prefetch_runs/validaddr_20260518_003655
+RUNNER=/cascade-mountdir/cascade_xiangshan_vanilla_control_20260514_0219/cascade/build/run_vanilla_notrace_0.1/default-verilator/Vtop_tiny_soc
+DONE prefetch_i_valid_base_zero_offset exit=0 elapsed=24 found_stop=0 reached_simlen=1 dump_count=0
+DONE prefetch_r_valid_base_zero_offset exit=0 elapsed=5 found_stop=1 reached_simlen=0 dump_count=0
+DONE prefetch_w_valid_base_zero_offset exit=0 elapsed=5 found_stop=1 reached_simlen=0 dump_count=0
+SUMMARY=/home/dubhe/wjs/cascade_cpu_fuzzing/mount/minimal_prefetch_runs/validaddr_20260518_003655/summary.tsv

@@ -1,0 +1,17 @@
+
+/cascade-mountdir/minimal_prefetch_runs/validaddr_20260518_003655/build/prefetch_i_valid_base_zero_offset.elf:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+0000000080000000 <_start>:
+    80000000:	0010071b          	addiw	x14,x0,1
+    80000004:	01f71713          	slli	x14,x14,0x1f
+    80000008:	00076013          	.word	0x00076013
+    8000000c:	0040006f          	jal	x0,80000010 <stop>
+
+0000000080000010 <stop>:
+    80000010:	600002b7          	lui	x5,0x60000
+    80000014:	4305                	c.li	x6,1
+    80000016:	0062b023          	sd	x6,0(x5) # 60000000 <_start-0x20000000>
+    8000001a:	a001                	c.j	8000001a <stop+0xa>
